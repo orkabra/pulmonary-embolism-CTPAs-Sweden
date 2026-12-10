@@ -13,6 +13,7 @@ Folder ```1.Indication```, contains the code for the Indication task, for identi
 to radiology departments accross Ragion Stockholm. 
 Folder ```2.Findings```, contains the code for the Findings task, for identifying any PE findings from radiology reports.
 
+The labelled data was split into the training set (70%), test set (20%) for development and the validation set (10%) was used as a hold-out set. 
 
 ## Repository structure
 ```       
