@@ -12,6 +12,7 @@ We dealed with two separate binary classification tasks. The information was con
 Folder ```1.Indication```, contains the code for the Indication task, for identifying Pulmonary Embolism (PE) indication from referrals 
 to radiology departments accross Ragion Stockholm. 
 Folder ```2.Findings```, contains the code for the Findings task, for identifying any PE findings from radiology reports.
+The public workflow ends with examination-level predictions.
 
 The labelled data was split into the training set (70%), test set (20%) for development and the validation set (10%) was used as a hold-out set. 
 
